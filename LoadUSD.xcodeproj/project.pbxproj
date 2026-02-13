@@ -1,0 +1,485 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E7922162F3ED66400D7FBAD /* Transform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E7922152F3ED66400D7FBAD /* Transform.swift */; };
+		1E7922192F3ED68200D7FBAD /* float4x4+Extensions.swift .swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E7922182F3ED68200D7FBAD /* float4x4+Extensions.swift .swift */; };
+		1E88760D2F3ECE8E00E05627 /* Hammer.usdz in Resources */ = {isa = PBXBuildFile; fileRef = 1E88760B2F3ECE8E00E05627 /* Hammer.usdz */; };
+		1E88760E2F3ECE8E00E05627 /* Wooden.usdz in Resources */ = {isa = PBXBuildFile; fileRef = 1E88760C2F3ECE8E00E05627 /* Wooden.usdz */; };
+		1E8876102F3ECEBA00E05627 /* VertexLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E88760F2F3ECEBA00E05627 /* VertexLayouts.swift */; };
+		1ED07AF92F0C0D150029B7E7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1ED07AF52F0C0D150029B7E7 /* Assets.xcassets */; };
+		1ED07AFA2F0C0D150029B7E7 /* LoadUSDApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07AF62F0C0D150029B7E7 /* LoadUSDApp.swift */; };
+		1ED07AFB2F0C0D150029B7E7 /* MetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07AF72F0C0D150029B7E7 /* MetalView.swift */; };
+		1ED07B042F0C0D530029B7E7 /* LookAt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B032F0C0D530029B7E7 /* LookAt.swift */; };
+		1ED07B062F0C0D690029B7E7 /* Perspective.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B052F0C0D690029B7E7 /* Perspective.swift */; };
+		1ED07B082F0C0D7F0029B7E7 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B072F0C0D7F0029B7E7 /* Camera.swift */; };
+		1ED07B0A2F0C0D890029B7E7 /* Entity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B092F0C0D890029B7E7 /* Entity.swift */; };
+		1ED07B0C2F0C0D970029B7E7 /* Mesh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B0B2F0C0D970029B7E7 /* Mesh.swift */; };
+		1ED07B0E2F0C0DA10029B7E7 /* AssetsLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B0D2F0C0DA10029B7E7 /* AssetsLoader.swift */; };
+		1ED07B112F0C0DCA0029B7E7 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B102F0C0DCA0029B7E7 /* Shaders.metal */; };
+		1ED07B132F0C0DDB0029B7E7 /* PlatformCompatibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B122F0C0DDB0029B7E7 /* PlatformCompatibility.swift */; };
+		1ED07B152F0C0DF20029B7E7 /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED07B142F0C0DF20029B7E7 /* Renderer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1E7922152F3ED66400D7FBAD /* Transform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transform.swift; sourceTree = "<group>"; };
+		1E7922182F3ED68200D7FBAD /* float4x4+Extensions.swift .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "float4x4+Extensions.swift .swift"; sourceTree = "<group>"; };
+		1E88760B2F3ECE8E00E05627 /* Hammer.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Hammer.usdz; sourceTree = "<group>"; };
+		1E88760C2F3ECE8E00E05627 /* Wooden.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Wooden.usdz; sourceTree = "<group>"; };
+		1E88760F2F3ECEBA00E05627 /* VertexLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VertexLayouts.swift; sourceTree = "<group>"; };
+		1ED07AE72F0C09AE0029B7E7 /* LoadUSD.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LoadUSD.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1ED07AF52F0C0D150029B7E7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1ED07AF62F0C0D150029B7E7 /* LoadUSDApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadUSDApp.swift; sourceTree = "<group>"; };
+		1ED07AF72F0C0D150029B7E7 /* MetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalView.swift; sourceTree = "<group>"; };
+		1ED07B032F0C0D530029B7E7 /* LookAt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LookAt.swift; sourceTree = "<group>"; };
+		1ED07B052F0C0D690029B7E7 /* Perspective.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Perspective.swift; sourceTree = "<group>"; };
+		1ED07B072F0C0D7F0029B7E7 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		1ED07B092F0C0D890029B7E7 /* Entity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entity.swift; sourceTree = "<group>"; };
+		1ED07B0B2F0C0D970029B7E7 /* Mesh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mesh.swift; sourceTree = "<group>"; };
+		1ED07B0D2F0C0DA10029B7E7 /* AssetsLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsLoader.swift; sourceTree = "<group>"; };
+		1ED07B0F2F0C0DB80029B7E7 /* Common.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Common.h; sourceTree = "<group>"; };
+		1ED07B102F0C0DCA0029B7E7 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Shaders.metal; sourceTree = "<group>"; };
+		1ED07B122F0C0DDB0029B7E7 /* PlatformCompatibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformCompatibility.swift; sourceTree = "<group>"; };
+		1ED07B142F0C0DF20029B7E7 /* Renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Renderer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1ED07AE42F0C09AE0029B7E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1E7922172F3ED67A00D7FBAD /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				1E7922182F3ED68200D7FBAD /* float4x4+Extensions.swift .swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		1ED07ADE2F0C09AE0029B7E7 = {
+			isa = PBXGroup;
+			children = (
+				1ED07AF82F0C0D150029B7E7 /* LoadUSD */,
+				1ED07AE82F0C09AE0029B7E7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1ED07AE82F0C09AE0029B7E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07AE72F0C09AE0029B7E7 /* LoadUSD.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1ED07AF82F0C0D150029B7E7 /* LoadUSD */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07AFC2F0C0D170029B7E7 /* App */,
+				1ED07AFD2F0C0D200029B7E7 /* Views */,
+				1ED07AFE2F0C0D240029B7E7 /* Models */,
+				1ED07AFF2F0C0D280029B7E7 /* Math */,
+				1ED07B002F0C0D2C0029B7E7 /* Module */,
+				1E7922172F3ED67A00D7FBAD /* Extensions */,
+				1ED07B012F0C0D310029B7E7 /* Shaders */,
+				1ED07B022F0C0D370029B7E7 /* Assets */,
+			);
+			path = LoadUSD;
+			sourceTree = "<group>";
+		};
+		1ED07AFC2F0C0D170029B7E7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07AF52F0C0D150029B7E7 /* Assets.xcassets */,
+				1ED07AF62F0C0D150029B7E7 /* LoadUSDApp.swift */,
+				1ED07B122F0C0DDB0029B7E7 /* PlatformCompatibility.swift */,
+				1E88760F2F3ECEBA00E05627 /* VertexLayouts.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1ED07AFD2F0C0D200029B7E7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07AF72F0C0D150029B7E7 /* MetalView.swift */,
+				1ED07B142F0C0DF20029B7E7 /* Renderer.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1ED07AFE2F0C0D240029B7E7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07B072F0C0D7F0029B7E7 /* Camera.swift */,
+				1ED07B092F0C0D890029B7E7 /* Entity.swift */,
+				1ED07B0B2F0C0D970029B7E7 /* Mesh.swift */,
+				1E7922152F3ED66400D7FBAD /* Transform.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1ED07AFF2F0C0D280029B7E7 /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07B032F0C0D530029B7E7 /* LookAt.swift */,
+				1ED07B052F0C0D690029B7E7 /* Perspective.swift */,
+			);
+			path = Math;
+			sourceTree = "<group>";
+		};
+		1ED07B002F0C0D2C0029B7E7 /* Module */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07B0D2F0C0DA10029B7E7 /* AssetsLoader.swift */,
+			);
+			path = Module;
+			sourceTree = "<group>";
+		};
+		1ED07B012F0C0D310029B7E7 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				1ED07B0F2F0C0DB80029B7E7 /* Common.h */,
+				1ED07B102F0C0DCA0029B7E7 /* Shaders.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		1ED07B022F0C0D370029B7E7 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				1E88760B2F3ECE8E00E05627 /* Hammer.usdz */,
+				1E88760C2F3ECE8E00E05627 /* Wooden.usdz */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1ED07AE62F0C09AE0029B7E7 /* LoadUSD */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1ED07AF22F0C09B00029B7E7 /* Build configuration list for PBXNativeTarget "LoadUSD" */;
+			buildPhases = (
+				1ED07AE32F0C09AE0029B7E7 /* Sources */,
+				1ED07AE42F0C09AE0029B7E7 /* Frameworks */,
+				1ED07AE52F0C09AE0029B7E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LoadUSD;
+			packageProductDependencies = (
+			);
+			productName = LoadUSD;
+			productReference = 1ED07AE72F0C09AE0029B7E7 /* LoadUSD.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1ED07ADF2F0C09AE0029B7E7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					1ED07AE62F0C09AE0029B7E7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 1ED07AE22F0C09AE0029B7E7 /* Build configuration list for PBXProject "LoadUSD" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1ED07ADE2F0C09AE0029B7E7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1ED07AE82F0C09AE0029B7E7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1ED07AE62F0C09AE0029B7E7 /* LoadUSD */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1ED07AE52F0C09AE0029B7E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E88760D2F3ECE8E00E05627 /* Hammer.usdz in Resources */,
+				1E88760E2F3ECE8E00E05627 /* Wooden.usdz in Resources */,
+				1ED07AF92F0C0D150029B7E7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1ED07AE32F0C09AE0029B7E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1ED07AFA2F0C0D150029B7E7 /* LoadUSDApp.swift in Sources */,
+				1ED07B0C2F0C0D970029B7E7 /* Mesh.swift in Sources */,
+				1ED07B082F0C0D7F0029B7E7 /* Camera.swift in Sources */,
+				1ED07B0A2F0C0D890029B7E7 /* Entity.swift in Sources */,
+				1E7922162F3ED66400D7FBAD /* Transform.swift in Sources */,
+				1ED07B152F0C0DF20029B7E7 /* Renderer.swift in Sources */,
+				1ED07B042F0C0D530029B7E7 /* LookAt.swift in Sources */,
+				1ED07B062F0C0D690029B7E7 /* Perspective.swift in Sources */,
+				1ED07B112F0C0DCA0029B7E7 /* Shaders.metal in Sources */,
+				1ED07AFB2F0C0D150029B7E7 /* MetalView.swift in Sources */,
+				1E7922192F3ED68200D7FBAD /* float4x4+Extensions.swift .swift in Sources */,
+				1E8876102F3ECEBA00E05627 /* VertexLayouts.swift in Sources */,
+				1ED07B0E2F0C0DA10029B7E7 /* AssetsLoader.swift in Sources */,
+				1ED07B132F0C0DDB0029B7E7 /* PlatformCompatibility.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1ED07AF02F0C09B00029B7E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1ED07AF12F0C09B00029B7E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1ED07AF32F0C09B00029B7E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.metal-lab.LoadUSD";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/$(TARGET_NAME)/Shaders/Common.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		1ED07AF42F0C09B00029B7E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.metal-lab.LoadUSD";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/$(TARGET_NAME)/Shaders/Common.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1ED07AE22F0C09AE0029B7E7 /* Build configuration list for PBXProject "LoadUSD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1ED07AF02F0C09B00029B7E7 /* Debug */,
+				1ED07AF12F0C09B00029B7E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1ED07AF22F0C09B00029B7E7 /* Build configuration list for PBXNativeTarget "LoadUSD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1ED07AF32F0C09B00029B7E7 /* Debug */,
+				1ED07AF42F0C09B00029B7E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1ED07ADF2F0C09AE0029B7E7 /* Project object */;
+}
